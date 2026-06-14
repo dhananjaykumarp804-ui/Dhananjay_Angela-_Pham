@@ -1,0 +1,156 @@
+[
+  {
+    "Id": "3001",
+    "DocNumber": "BILL-DUKE-2026-10",
+    "VendorRef": { "value": "119", "name": "Duke Energy" },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-20",
+    "Line": [ { "Amount": 214.37, "Description": "Electric service - September 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Utilities Expense", "value": "210" } } } ],
+    "TotalAmt": 214.37,
+    "Balance": 214.37,
+    "PrivateNote": "Monthly electric bill."
+  },
+  {
+    "Id": "3002",
+    "DocNumber": "BILL-RW-2026-10",
+    "VendorRef": { "value": "120", "name": "Raleigh Water" },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-15",
+    "Line": [ { "Amount": 87.50, "Description": "Water service - September 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Utilities Expense", "value": "210" } } } ],
+    "TotalAmt": 87.50,
+    "Balance": 87.50,
+    "PrivateNote": "Bi-monthly water bill."
+  },
+  {
+    "Id": "3003",
+    "DocNumber": "BILL-DEN-2026-10",
+    "VendorRef": { "value": "121", "name": "Dominion Energy NC" },
+    "TxnDate": "2026-10-03",
+    "DueDate": "2026-10-25",
+    "Line": [ { "Amount": 62.18, "Description": "Natural gas - September 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Utilities Expense", "value": "210" } } } ],
+    "TotalAmt": 62.18,
+    "Balance": 62.18,
+    "PrivateNote": "Monthly gas bill."
+  },
+  {
+    "Id": "3004",
+    "DocNumber": "BILL-GF-2026-10",
+    "VendorRef": { "value": "122", "name": "Google Fiber" },
+    "TxnDate": "2026-10-05",
+    "DueDate": "2026-10-26",
+    "Line": [ { "Amount": 70.00, "Description": "Internet service - October 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Utilities Expense", "value": "210" } } } ],
+    "TotalAmt": 70.00,
+    "Balance": 70.00,
+    "PrivateNote": "Monthly internet."
+  },
+  {
+    "Id": "3005",
+    "DocNumber": "BILL-HVAC-2026-001",
+    "VendorRef": { "value": "107", "name": "Precision HVAC" },
+    "TxnDate": "2026-08-20",
+    "DueDate": "2026-09-10",
+    "Line": [ { "Amount": 4800.00, "Description": "HVAC replacement - 3 ton heat pump (EST-HVAC-2026-001)", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Home Improvement", "value": "213" } } } ],
+    "TotalAmt": 4800.00,
+    "Balance": 0.00,
+    "PrivateNote": "Paid 2026-08-25 by check."
+  },
+  {
+    "Id": "3006",
+    "DocNumber": "BILL-PEST-2026-09",
+    "VendorRef": { "value": "106", "name": "PestGuard Raleigh" },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [ { "Amount": 180.00, "Description": "Quarterly pest control - September 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Home Maintenance", "value": "214" } } } ],
+    "TotalAmt": 180.00,
+    "Balance": 180.00,
+    "PrivateNote": "Q3 treatment."
+  },
+  {
+    "Id": "3007",
+    "DocNumber": "BILL-CLEAN-2026-09",
+    "VendorRef": { "value": "109", "name": "CleanPro Services" },
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-09-15",
+    "Line": [ { "Amount": 210.00, "Description": "Bi-weekly cleaning - August 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Home Maintenance", "value": "214" } } } ],
+    "TotalAmt": 210.00,
+    "Balance": 0.00,
+    "PrivateNote": "Paid 2026-09-05."
+  },
+  {
+    "Id": "3008",
+    "DocNumber": "BILL-LAWN-2026-09",
+    "VendorRef": { "value": "105", "name": "Carolina Lawn Care" },
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-09-15",
+    "Line": [ { "Amount": 145.00, "Description": "Weekly mowing and maintenance - August 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Home Maintenance", "value": "214" } } } ],
+    "TotalAmt": 145.00,
+    "Balance": 145.00,
+    "PrivateNote": "Monthly lawn service."
+  },
+  {
+    "Id": "3009",
+    "DocNumber": "BILL-INS-2026-09",
+    "VendorRef": { "value": "125", "name": "State Farm Insurance" },
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-09-30",
+    "Line": [ { "Amount": 380.00, "Description": "Homeowners insurance - annual renewal", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Insurance Expense", "value": "211" } } } ],
+    "TotalAmt": 380.00,
+    "Balance": 0.00,
+    "PrivateNote": "Paid 2026-09-01 auto-pay."
+  },
+  {
+    "Id": "3010",
+    "DocNumber": "BILL-PCC-2026-09",
+    "VendorRef": { "value": "114", "name": "Prestonwood Country Club" },
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-09-30",
+    "Line": [ { "Amount": 450.00, "Description": "Monthly membership dues - September 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Entertainment", "value": "215" } } } ],
+    "TotalAmt": 450.00,
+    "Balance": 0.00,
+    "PrivateNote": "Auto-pay."
+  },
+  {
+    "Id": "3011",
+    "DocNumber": "BILL-CCR-2026-09",
+    "VendorRef": { "value": "113", "name": "Coastal Coffee Roasters" },
+    "TxnDate": "2026-09-08",
+    "DueDate": "2026-09-22",
+    "Line": [ { "Amount": 45.75, "Description": "Coffee bean subscription - monthly roast", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Groceries", "value": "216" } } } ],
+    "TotalAmt": 45.75,
+    "Balance": 45.75,
+    "PrivateNote": "Monthly coffee subscription."
+  },
+  {
+    "Id": "3012",
+    "DocNumber": "BILL-SOCCER-2026-09",
+    "VendorRef": { "value": "111", "name": "Raleigh FC Soccer Club" },
+    "TxnDate": "2026-08-15",
+    "DueDate": "2026-09-01",
+    "Line": [ { "Amount": 325.00, "Description": "Fall 2026 season registration - Minh", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Education & Activities", "value": "217" } } } ],
+    "TotalAmt": 325.00,
+    "Balance": 0.00,
+    "PrivateNote": "Paid 2026-08-20."
+  },
+  {
+    "Id": "3013",
+    "DocNumber": "BILL-PIANO-2026-09",
+    "VendorRef": { "value": "110", "name": "PianoWorks Academy" },
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-09-15",
+    "Line": [ { "Amount": 160.00, "Description": "Monthly piano lessons - September 2026", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Education & Activities", "value": "217" } } } ],
+    "TotalAmt": 160.00,
+    "Balance": 0.00,
+    "PrivateNote": "Auto-pay."
+  },
+  {
+    "Id": "3014",
+    "DocNumber": "BILL-GUT-2026-09",
+    "VendorRef": { "value": "116", "name": "The Gutter Guys" },
+    "TxnDate": "2026-09-10",
+    "DueDate": "2026-10-10",
+    "Line": [ { "Amount": 440.00, "Description": "Gutter cleaning and downspout repair", "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Home Maintenance", "value": "214" } } } ],
+    "TotalAmt": 440.00,
+    "Balance": 440.00,
+    "PrivateNote": "Seasonal gutter maintenance."
+  }
+]

@@ -1,0 +1,13 @@
+gid,name,project_gid,section_gid,assignee_gid,completed,due_on,notes,created_at,modified_at
+120600001,Kitchen Remodel - 2024,120500001,120600100,120400010,true,2024-11-15,"Contractor: Carpenter & Co. Quality: 5/5. 12% over budget, finished on time. Excellent workmanship throughout. Would hire again.",2024-06-01T10:00:00.000Z,2024-11-15T16:00:00.000Z
+120600002,Sunroom Addition (Cancelled),120500001,120600100,120400010,false,,"Cancelled. Contractor: Pinnacle Builders. Cancelled due to dispute over change order pricing and timeline delays. Past project: Sunroom Addition - 2025. Change order amount: $4,200.00.",2025-03-01T09:00:00.000Z,2025-09-15T14:00:00.000Z
+120600003,Kitchen cabinetry decision,120500001,120600100,120400010,false,,"Angela pinned White Oak as her reference finish. Contractor will confirm availability. Research state - waiting on supplier confirmation before making final decision.",2026-09-10T14:00:00.000Z,2026-09-20T11:00:00.000Z
+120600004,Review contractor proposals,120500001,120600100,120400010,false,2026-10-01,Compare C&C, PB, and RRG proposals. Decision needed by Oct 1 to secure timeline.,2026-09-08T08:00:00.000Z,2026-09-22T15:00:00.000Z
+120600005,Get final budget approval,120500001,120600100,120400010,false,2026-10-01,Review against Kitchen FY2026 budget. Confirm contingency allocation.,2026-09-08T08:00:00.000Z,2026-09-20T09:00:00.000Z
+120600006,Holiday gift planning,120500004,120600200,120400010,false,2026-12-01,Brainstorm gift ideas for family. Set budget per person.,2026-09-15T10:00:00.000Z,2026-09-15T10:00:00.000Z
+120600007,Garden spring prep,120500002,120600200,120400010,false,2027-03-01,Plan raised bed layout and seed orders. Start seedlings indoors in Feb.,2026-09-01T09:00:00.000Z,2026-09-01T09:00:00.000Z
+120600008,Minh's birthday party planning,120500002,120600200,120400010,false,2026-11-15,Venue booking and guest list. Theme: space/astronaut.,2026-09-10T11:00:00.000Z,2026-09-10T11:00:00.000Z
+120600009,Garage organization project,120500002,120600200,120400010,false,2026-10-30,Shelving units and tool storage. Donate unused items.,2026-09-05T14:00:00.000Z,2026-09-05T14:00:00.000Z
+120600010,D&D campaign session prep,120500003,120600300,120400010,false,2026-09-27,Prep Underdark encounter maps and NPC dialogue for Saturday session.,2026-09-01T18:00:00.000Z,2026-09-22T20:00:00.000Z
+120600011,Coffee roasting experiment log,120500002,120600200,120400010,false,,Document roast profiles for Ethiopian Yirgacheffe batch. Note curve adjustments.,2026-08-20T08:00:00.000Z,2026-09-18T07:30:00.000Z
+120600012,Annual insurance review,120500002,120600200,120400010,false,2026-10-15,Review homeowners and auto policies. Check for rate changes.,2026-09-01T08:00:00.000Z,2026-09-01T08:00:00.000Z

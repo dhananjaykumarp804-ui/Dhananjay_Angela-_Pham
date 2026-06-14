@@ -1,0 +1,8 @@
+zpid,address,city,state,zipcode,latitude,longitude,bedrooms,bathrooms,living_area_sqft,lot_size_sqft,year_built,home_type,list_price,zestimate,rent_zestimate,status,days_on_zillow,listing_agent_id
+99001001,"1242 Peachtree St NW",Atlanta,GA,30309,33.7868,-84.3830,3,2.5,1950,4200,2005,Condo,475000,468000,2200,FOR_SALE,14,agent-ATL-01
+99001002,"4510 Providence Rd",Charlotte,NC,28211,35.1705,-80.8015,4,3.0,2650,9200,2010,SingleFamily,620000,615000,2800,FOR_SALE,22,agent-CLT-01
+99001003,"86 Broad St",Charleston,SC,29401,32.7765,-79.9311,2,2.0,1250,0,1925,Condo,535000,528000,2400,FOR_SALE,8,agent-CHS-01
+99001004,"2204 West End Ave",Nashville,TN,37203,36.1482,-86.8028,3,2.0,1800,5400,1960,SingleFamily,589000,582000,2600,FOR_SALE,31,agent-NSH-01
+99001005,"1780 Baytree Dr",Hilton Head Island,SC,29928,32.1537,-80.7625,3,2.5,2100,7500,2008,SingleFamily,725000,718000,3200,FOR_SALE,5,agent-HHI-01
+99001006,"332 Elmwood Park Blvd",New Orleans,LA,70123,29.9641,-90.1934,4,3.0,2400,8400,1998,SingleFamily,415000,408000,2400,SOLD,0,agent-NOLA-01
+99001007,"58 Magnolia Ave",Greenville,SC,29601,34.8526,-82.3940,2,1.5,1420,5200,1955,SingleFamily,345000,341000,1800,FOR_SALE,11,agent-GVL-01

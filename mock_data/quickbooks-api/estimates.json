@@ -1,0 +1,262 @@
+[
+  {
+    "Id": "4001",
+    "DocNumber": "EST-CC-2026-001",
+    "TxnDate": "2026-09-20",
+    "ExpirationDate": "2026-10-20",
+    "CustomerRef": { "value": "101", "name": "Carpenter & Co." },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 12400.00, "DetailType": "SalesItemLineDetail", "Description": "Cabinetry - Maple Shaker style", "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Cabinetry" }, "UnitPrice": 12400.00, "Qty": 1 } },
+      { "Id": "2", "LineNum": 2, "Amount": 5200.00, "DetailType": "SalesItemLineDetail", "Description": "Quartz countertop fabrication and installation", "SalesItemLineDetail": { "ItemRef": { "value": "2", "name": "Countertop" }, "UnitPrice": 5200.00, "Qty": 1 } },
+      { "Id": "3", "LineNum": 3, "Amount": 3800.00, "DetailType": "SalesItemLineDetail", "Description": "Demolition and disposal", "SalesItemLineDetail": { "ItemRef": { "value": "3", "name": "Demolition" }, "UnitPrice": 3800.00, "Qty": 1 } },
+      { "Id": "4", "LineNum": 4, "Amount": 3200.00, "DetailType": "SalesItemLineDetail", "Description": "Electrical rewiring and code updates", "SalesItemLineDetail": { "ItemRef": { "value": "4", "name": "Electrical" }, "UnitPrice": 3200.00, "Qty": 1 } },
+      { "Id": "5", "LineNum": 5, "Amount": 2800.00, "DetailType": "SalesItemLineDetail", "Description": "Plumbing rough-in and fixture install", "SalesItemLineDetail": { "ItemRef": { "value": "5", "name": "Plumbing" }, "UnitPrice": 2800.00, "Qty": 1 } },
+      { "Id": "6", "LineNum": 6, "Amount": 2400.00, "DetailType": "SalesItemLineDetail", "Description": "Hardwood flooring repair and stain match", "SalesItemLineDetail": { "ItemRef": { "value": "6", "name": "Flooring" }, "UnitPrice": 2400.00, "Qty": 1 } },
+      { "Id": "7", "LineNum": 7, "Amount": 1800.00, "DetailType": "SalesItemLineDetail", "Description": "Tile backsplash installation", "SalesItemLineDetail": { "ItemRef": { "value": "7", "name": "Backsplash" }, "UnitPrice": 1800.00, "Qty": 1 } },
+      { "Id": "8", "LineNum": 8, "Amount": 17200.00, "DetailType": "SalesItemLineDetail", "Description": "General labor (revised)", "SalesItemLineDetail": { "ItemRef": { "value": "8", "name": "Labor" }, "UnitPrice": 17200.00, "Qty": 1 } },
+      { "Id": "9", "LineNum": 9, "Amount": 850.00, "DetailType": "SalesItemLineDetail", "Description": "Permit fees", "SalesItemLineDetail": { "ItemRef": { "value": "9", "name": "Permits" }, "UnitPrice": 850.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 44800.00,
+    "TxnStatus": "Pending",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-09-20T14:00:00-05:00", "LastUpdatedTime": "2026-09-20T14:00:00-05:00", "Note": "Revised quote - finish changed to Maple per stock availability. Timeline: 8 weeks. Contingency: 15%." },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "4002",
+    "DocNumber": "EST-PB-2026-001",
+    "TxnDate": "2026-09-22",
+    "ExpirationDate": "2026-10-22",
+    "CustomerRef": { "value": "102", "name": "Pinnacle Builders" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 9800.00, "DetailType": "SalesItemLineDetail", "Description": "Cabinetry - Cherry Shaker style", "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Cabinetry" }, "UnitPrice": 9800.00, "Qty": 1 } },
+      { "Id": "2", "LineNum": 2, "Amount": 5400.00, "DetailType": "SalesItemLineDetail", "Description": "Quartz countertop premium fabrication", "SalesItemLineDetail": { "ItemRef": { "value": "2", "name": "Countertop" }, "UnitPrice": 5400.00, "Qty": 1 } },
+      { "Id": "3", "LineNum": 3, "Amount": 3500.00, "DetailType": "SalesItemLineDetail", "Description": "Demolition and disposal", "SalesItemLineDetail": { "ItemRef": { "value": "3", "name": "Demolition" }, "UnitPrice": 3500.00, "Qty": 1 } },
+      { "Id": "4", "LineNum": 4, "Amount": 3500.00, "DetailType": "SalesItemLineDetail", "Description": "Electrical rewiring and panel upgrade", "SalesItemLineDetail": { "ItemRef": { "value": "4", "name": "Electrical" }, "UnitPrice": 3500.00, "Qty": 1 } },
+      { "Id": "5", "LineNum": 5, "Amount": 4600.00, "DetailType": "SalesItemLineDetail", "Description": "Custom millwork and crown molding", "SalesItemLineDetail": { "ItemRef": { "value": "15", "name": "Custom Millwork" }, "UnitPrice": 4600.00, "Qty": 1 } },
+      { "Id": "6", "LineNum": 6, "Amount": 21500.00, "DetailType": "SalesItemLineDetail", "Description": "General labor (revised)", "SalesItemLineDetail": { "ItemRef": { "value": "8", "name": "Labor" }, "UnitPrice": 21500.00, "Qty": 1 } },
+      { "Id": "7", "LineNum": 7, "Amount": 2800.00, "DetailType": "SalesItemLineDetail", "Description": "Project management fee", "SalesItemLineDetail": { "ItemRef": { "value": "16", "name": "Project Management" }, "UnitPrice": 2800.00, "Qty": 1 } },
+      { "Id": "8", "LineNum": 8, "Amount": 850.00, "DetailType": "SalesItemLineDetail", "Description": "Permit fees", "SalesItemLineDetail": { "ItemRef": { "value": "9", "name": "Permits" }, "UnitPrice": 850.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 51200.00,
+    "TxnStatus": "Pending",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-09-22T10:00:00-05:00", "LastUpdatedTime": "2026-09-22T10:00:00-05:00", "Note": "Revised scope - custom millwork added. Timeline: 7 weeks." },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "4003",
+    "DocNumber": "EST-RRG-2026-001",
+    "TxnDate": "2026-09-18",
+    "ExpirationDate": "2026-10-18",
+    "CustomerRef": { "value": "103", "name": "Raleigh Renovation Group" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 11000.00, "DetailType": "SalesItemLineDetail", "Description": "Cabinetry - White Oak Shaker style", "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Cabinetry" }, "UnitPrice": 11000.00, "Qty": 1 } },
+      { "Id": "2", "LineNum": 2, "Amount": 4800.00, "DetailType": "SalesItemLineDetail", "Description": "Quartz countertop fabrication and installation", "SalesItemLineDetail": { "ItemRef": { "value": "2", "name": "Countertop" }, "UnitPrice": 4800.00, "Qty": 1 } },
+      { "Id": "3", "LineNum": 3, "Amount": 3200.00, "DetailType": "SalesItemLineDetail", "Description": "Demolition and disposal", "SalesItemLineDetail": { "ItemRef": { "value": "3", "name": "Demolition" }, "UnitPrice": 3200.00, "Qty": 1 } },
+      { "Id": "4", "LineNum": 4, "Amount": 2800.00, "DetailType": "SalesItemLineDetail", "Description": "Electrical rewiring", "SalesItemLineDetail": { "ItemRef": { "value": "4", "name": "Electrical" }, "UnitPrice": 2800.00, "Qty": 1 } },
+      { "Id": "5", "LineNum": 5, "Amount": 2200.00, "DetailType": "SalesItemLineDetail", "Description": "Plumbing rough-in", "SalesItemLineDetail": { "ItemRef": { "value": "5", "name": "Plumbing" }, "UnitPrice": 2200.00, "Qty": 1 } },
+      { "Id": "6", "LineNum": 6, "Amount": 14800.00, "DetailType": "SalesItemLineDetail", "Description": "General labor (with 10% promo discount applied)", "SalesItemLineDetail": { "ItemRef": { "value": "8", "name": "Labor" }, "UnitPrice": 14800.00, "Qty": 1 } },
+      { "Id": "7", "LineNum": 7, "Amount": 1500.00, "DetailType": "SalesItemLineDetail", "Description": "Design consultation fee", "SalesItemLineDetail": { "ItemRef": { "value": "17", "name": "Design Consultation" }, "UnitPrice": 1500.00, "Qty": 1 } },
+      { "Id": "8", "LineNum": 8, "Amount": 850.00, "DetailType": "SalesItemLineDetail", "Description": "Permit handling", "SalesItemLineDetail": { "ItemRef": { "value": "9", "name": "Permits" }, "UnitPrice": 850.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 41500.00,
+    "TxnStatus": "Pending",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-09-18T09:00:00-05:00", "LastUpdatedTime": "2026-09-18T09:00:00-05:00", "Note": "Promotion 10% off labor applied. Timeline: 10 weeks. Permit contingency: permits add 3 weeks per city requirements." },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "4004",
+    "DocNumber": "EST-CC-2026-001-A",
+    "TxnDate": "2026-09-10",
+    "ExpirationDate": "2026-10-10",
+    "CustomerRef": { "value": "101", "name": "Carpenter & Co." },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 13200.00, "DetailType": "SalesItemLineDetail", "Description": "Cabinetry - White Oak Shaker style", "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Cabinetry" }, "UnitPrice": 13200.00, "Qty": 1 } },
+      { "Id": "2", "LineNum": 2, "Amount": 5200.00, "DetailType": "SalesItemLineDetail", "Description": "Quartz countertop fabrication and installation", "SalesItemLineDetail": { "ItemRef": { "value": "2", "name": "Countertop" }, "UnitPrice": 5200.00, "Qty": 1 } },
+      { "Id": "3", "LineNum": 3, "Amount": 3800.00, "DetailType": "SalesItemLineDetail", "Description": "Demolition and disposal", "SalesItemLineDetail": { "ItemRef": { "value": "3", "name": "Demolition" }, "UnitPrice": 3800.00, "Qty": 1 } },
+      { "Id": "4", "LineNum": 4, "Amount": 3200.00, "DetailType": "SalesItemLineDetail", "Description": "Electrical rewiring and code updates", "SalesItemLineDetail": { "ItemRef": { "value": "4", "name": "Electrical" }, "UnitPrice": 3200.00, "Qty": 1 } },
+      { "Id": "5", "LineNum": 5, "Amount": 2800.00, "DetailType": "SalesItemLineDetail", "Description": "Plumbing rough-in and fixture install", "SalesItemLineDetail": { "ItemRef": { "value": "5", "name": "Plumbing" }, "UnitPrice": 2800.00, "Qty": 1 } },
+      { "Id": "6", "LineNum": 6, "Amount": 2400.00, "DetailType": "SalesItemLineDetail", "Description": "Hardwood flooring repair and stain match", "SalesItemLineDetail": { "ItemRef": { "value": "6", "name": "Flooring" }, "UnitPrice": 2400.00, "Qty": 1 } },
+      { "Id": "7", "LineNum": 7, "Amount": 1800.00, "DetailType": "SalesItemLineDetail", "Description": "Tile backsplash installation", "SalesItemLineDetail": { "ItemRef": { "value": "7", "name": "Backsplash" }, "UnitPrice": 1800.00, "Qty": 1 } },
+      { "Id": "8", "LineNum": 8, "Amount": 18700.00, "DetailType": "SalesItemLineDetail", "Description": "General labor", "SalesItemLineDetail": { "ItemRef": { "value": "8", "name": "Labor" }, "UnitPrice": 18700.00, "Qty": 1 } },
+      { "Id": "9", "LineNum": 9, "Amount": 850.00, "DetailType": "SalesItemLineDetail", "Description": "Permit fees", "SalesItemLineDetail": { "ItemRef": { "value": "9", "name": "Permits" }, "UnitPrice": 850.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 48300.00,
+    "TxnStatus": "Revised",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-09-10T11:00:00-05:00", "LastUpdatedTime": "2026-09-20T14:00:00-05:00", "Note": "Superseded by EST-CC-2026-001. Original quote before scope reduction and finish change." },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "4005",
+    "DocNumber": "EST-PB-2026-001-A",
+    "TxnDate": "2026-09-15",
+    "ExpirationDate": "2026-10-15",
+    "CustomerRef": { "value": "102", "name": "Pinnacle Builders" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 10200.00, "DetailType": "SalesItemLineDetail", "Description": "Cabinetry - Cherry Shaker style", "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Cabinetry" }, "UnitPrice": 10200.00, "Qty": 1 } },
+      { "Id": "2", "LineNum": 2, "Amount": 5400.00, "DetailType": "SalesItemLineDetail", "Description": "Quartz countertop premium fabrication", "SalesItemLineDetail": { "ItemRef": { "value": "2", "name": "Countertop" }, "UnitPrice": 5400.00, "Qty": 1 } },
+      { "Id": "3", "LineNum": 3, "Amount": 3500.00, "DetailType": "SalesItemLineDetail", "Description": "Demolition and disposal", "SalesItemLineDetail": { "ItemRef": { "value": "3", "name": "Demolition" }, "UnitPrice": 3500.00, "Qty": 1 } },
+      { "Id": "4", "LineNum": 4, "Amount": 3500.00, "DetailType": "SalesItemLineDetail", "Description": "Electrical rewiring and panel upgrade", "SalesItemLineDetail": { "ItemRef": { "value": "4", "name": "Electrical" }, "UnitPrice": 3500.00, "Qty": 1 } },
+      { "Id": "5", "LineNum": 5, "Amount": 22900.00, "DetailType": "SalesItemLineDetail", "Description": "General labor (original scope)", "SalesItemLineDetail": { "ItemRef": { "value": "8", "name": "Labor" }, "UnitPrice": 22900.00, "Qty": 1 } },
+      { "Id": "6", "LineNum": 6, "Amount": 7300.00, "DetailType": "SalesItemLineDetail", "Description": "Custom millwork and trim", "SalesItemLineDetail": { "ItemRef": { "value": "15", "name": "Custom Millwork" }, "UnitPrice": 7300.00, "Qty": 1 } },
+      { "Id": "7", "LineNum": 7, "Amount": 850.00, "DetailType": "SalesItemLineDetail", "Description": "Permit fees", "SalesItemLineDetail": { "ItemRef": { "value": "9", "name": "Permits" }, "UnitPrice": 850.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 52800.00,
+    "TxnStatus": "Revised",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-09-15T09:00:00-05:00", "LastUpdatedTime": "2026-09-22T10:00:00-05:00", "Note": "Superseded by EST-PB-2026-001. Original scope before millwork restructuring and timeline adjustment." },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "4006",
+    "DocNumber": "EST-MISC-2026-001",
+    "TxnDate": "2026-09-25",
+    "ExpirationDate": "2026-10-25",
+    "CustomerRef": { "value": "126", "name": "Pinnacle Home Solutions" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 50500.00, "DetailType": "SalesItemLineDetail", "Description": "Kitchen renovation package - all-inclusive", "SalesItemLineDetail": { "ItemRef": { "value": "18", "name": "Kitchen Package" }, "UnitPrice": 50500.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 50500.00,
+    "TxnStatus": "Pending",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-09-25T15:00:00-05:00", "LastUpdatedTime": "2026-09-25T15:00:00-05:00", "Note": "Initial quote from Pinnacle Home Solutions - not a finalist contractor." },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "4007",
+    "DocNumber": "EST-HVAC-2026-001",
+    "TxnDate": "2026-08-10",
+    "ExpirationDate": "2026-09-10",
+    "CustomerRef": { "value": "107", "name": "Precision HVAC" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 4800.00, "DetailType": "SalesItemLineDetail", "Description": "HVAC replacement - 3 ton heat pump", "SalesItemLineDetail": { "ItemRef": { "value": "19", "name": "HVAC System" }, "UnitPrice": 4800.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 4800.00,
+    "TxnStatus": "Accepted",
+    "AcceptedDate": "2026-08-18",
+    "LinkedTxn": [{"TxnId": "3005", "TxnType": "Bill"}],
+    "MetaData": { "CreateTime": "2026-08-10T08:00:00-05:00", "LastUpdatedTime": "2026-08-18T12:00:00-05:00" },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "4008",
+    "DocNumber": "EST-ROOF-2026-001",
+    "TxnDate": "2026-07-05",
+    "ExpirationDate": "2026-08-05",
+    "CustomerRef": { "value": "108", "name": "RoofGuard Solutions" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 7200.00, "DetailType": "SalesItemLineDetail", "Description": "Roof repair - 30 sqft shingle replacement", "SalesItemLineDetail": { "ItemRef": { "value": "20", "name": "Roofing" }, "UnitPrice": 7200.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 7200.00,
+    "TxnStatus": "Rejected",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-07-05T10:00:00-05:00", "LastUpdatedTime": "2026-07-20T09:00:00-05:00" },
+    "SyncToken": "2"
+  },
+  {
+    "Id": "4009",
+    "DocNumber": "EST-LAND-2026-001",
+    "TxnDate": "2026-06-01",
+    "ExpirationDate": "2026-07-01",
+    "CustomerRef": { "value": "105", "name": "Carolina Lawn Care" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 2400.00, "DetailType": "SalesItemLineDetail", "Description": "Annual landscaping design and planting", "SalesItemLineDetail": { "ItemRef": { "value": "21", "name": "Landscaping" }, "UnitPrice": 2400.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 2400.00,
+    "TxnStatus": "Closed",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-06-01T13:00:00-05:00", "LastUpdatedTime": "2026-06-15T11:00:00-05:00" },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "4010",
+    "DocNumber": "EST-FENCE-2026-001",
+    "TxnDate": "2026-05-20",
+    "ExpirationDate": "2026-06-20",
+    "CustomerRef": { "value": "117", "name": "HandyPro Services" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 1800.00, "DetailType": "SalesItemLineDetail", "Description": "Fence repair and section replacement", "SalesItemLineDetail": { "ItemRef": { "value": "22", "name": "Fencing" }, "UnitPrice": 1800.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 1800.00,
+    "TxnStatus": "Pending",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-05-20T10:00:00-05:00", "LastUpdatedTime": "2026-05-20T10:00:00-05:00" },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "4011",
+    "DocNumber": "EST-DRIV-2026-001",
+    "TxnDate": "2026-04-12",
+    "ExpirationDate": "2026-05-12",
+    "CustomerRef": { "value": "116", "name": "The Gutter Guys" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 3200.00, "DetailType": "SalesItemLineDetail", "Description": "Driveway sealing and gutter replacement", "SalesItemLineDetail": { "ItemRef": { "value": "23", "name": "Driveway & Gutters" }, "UnitPrice": 3200.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 3200.00,
+    "TxnStatus": "Pending",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-04-12T09:00:00-05:00", "LastUpdatedTime": "2026-04-12T09:00:00-05:00" },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "4012",
+    "DocNumber": "EST-GEN-2026-001",
+    "TxnDate": "2026-03-01",
+    "ExpirationDate": "2026-04-01",
+    "CustomerRef": { "value": "117", "name": "HandyPro Services" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 5600.00, "DetailType": "SalesItemLineDetail", "Description": "Standby generator installation", "SalesItemLineDetail": { "ItemRef": { "value": "24", "name": "Generator" }, "UnitPrice": 5600.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 5600.00,
+    "TxnStatus": "Closed",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-03-01T14:00:00-05:00", "LastUpdatedTime": "2026-03-20T10:00:00-05:00" },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "4013",
+    "DocNumber": "EST-HOL-2026-001",
+    "TxnDate": "2026-11-10",
+    "ExpirationDate": "2026-12-10",
+    "CustomerRef": { "value": "117", "name": "HandyPro Services" },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 750.00, "DetailType": "SalesItemLineDetail", "Description": "Holiday light installation - full house wrap", "SalesItemLineDetail": { "ItemRef": { "value": "25", "name": "Holiday Lights" }, "UnitPrice": 750.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 750.00,
+    "TxnStatus": "Pending",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2026-11-10T11:00:00-05:00", "LastUpdatedTime": "2026-11-10T11:00:00-05:00" },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "4014",
+    "DocNumber": "EST-CC-2026-002",
+    "TxnDate": "2025-06-15",
+    "ExpirationDate": "2025-08-15",
+    "CustomerRef": { "value": "101", "name": "Carpenter & Co." },
+    "Line": [
+      { "Id": "1", "LineNum": 1, "Amount": 35000.00, "DetailType": "SalesItemLineDetail", "Description": "Basement finish-out - rough estimate", "SalesItemLineDetail": { "ItemRef": { "value": "26", "name": "Basement Finish" }, "UnitPrice": 35000.00, "Qty": 1 } }
+    ],
+    "TotalAmt": 35000.00,
+    "TxnStatus": "Closed",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "MetaData": { "CreateTime": "2025-06-15T10:00:00-05:00", "LastUpdatedTime": "2025-08-01T14:00:00-05:00" },
+    "SyncToken": "2"
+  }
+]

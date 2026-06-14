@@ -1,0 +1,45 @@
+From: Angela Marsh <angela.marsh@example.com>
+To: bids@carpenterco.example
+Date: 2026-10-08
+Subject: Kitchen renovation request
+
+Hi - we are collecting proposals for a Raleigh kitchen renovation. Budget target is around $78k including contingency. Please include permits, cabinet lead times, and projected duration.
+
+---
+From: Nate Alvarez <nate@carpenterco.example>
+Date: 2026-10-10
+Subject: Re: Kitchen renovation request
+
+Angela, based on photos only, C&C is probably in the $69,500-$71,000 range before we confirm cabinet availability. That is only a preliminary planning estimate, not our formal proposal.
+
+---
+From: Dana Price <dana@pinnaclebuilders.example>
+Date: 2026-10-11
+
+Pinnacle can start late November. Early timeline guess is 12 weeks because our tile subcontractor is still closing a Five Points job. Formal proposal will use the estimator's schedule, not this rough email.
+
+---
+From: Mallory Kim <mallory@raleighrenogroup.example>
+Date: 2026-10-12
+
+RRG can keep the job under $70k if the fall promo is accepted. We usually handle permits, though final dates depend on City of Raleigh review.
+
+---
+From: Angela Marsh <angela.marsh@example.com>
+Date: 2026-10-23
+
+Please send revised quotes after the cabinet/scope review. I have a corkboard note showing Dove White and Calacatta Laza, but OakBridge availability may have changed.
+
+---
+From: Nate Alvarez <nate@carpenterco.example>
+Date: 2026-10-25
+
+Attached is revised C&C proposal CC-REN-2026-1017-R1. Revised total is $74,890. Cabinet finish moved to Natural Maple because Dove White is discontinued. Can Angela reply "approved" by email to lock this pricing?
+
+---
+From: Dana Price <dana@pinnaclebuilders.example>
+Date: 2026-10-26
+
+Pinnacle revised quote is $77,920 with the PM fee split out. Schedule is now 8 weeks due to crew reallocation.
+
+NOTE: Early figures in this thread were planning estimates only; formal attached proposal PDFs/DOCX supersede email guesses.

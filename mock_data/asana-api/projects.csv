@@ -1,0 +1,5 @@
+gid,name,workspace_gid,owner_gid,color,archived,notes,created_at
+120500001,Home Renovation Projects,120400001,120400010,dark-green,false,Kitchen and home improvement project tracking,2026-01-15T09:00:00.000Z
+120500002,Personal Tasks,120400001,120400010,dark-blue,false,Everyday household and family to-dos,2026-01-15T09:01:00.000Z
+120500003,D&D Campaign Planning,120400001,120400010,dark-purple,false,Friday night campaign worldbuilding and session prep,2026-02-10T18:00:00.000Z
+120500004,Holiday Planning 2026,120400001,120400010,dark-red,false,Fall and winter holiday organizing,2026-09-01T10:00:00.000Z

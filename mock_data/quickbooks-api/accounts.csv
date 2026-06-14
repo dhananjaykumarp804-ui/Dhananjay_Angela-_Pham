@@ -1,0 +1,13 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+201,Home Renovation Fund,Equity,RetainedEarnings,55000.00,true,Equity,Kitchen FY2026 renovation budget allocation
+202,Home Equity Line of Credit,Liability,LineOfCredit,35000.00,true,Liability,Credit line for home improvements
+203,Checking,Asset,Bank,12480.63,true,Asset,Main household checking account
+204,Savings,Asset,Savings,45200.18,true,Asset,Household savings account
+205,Visa Rewards Card,Liability,CreditCard,1240.50,true,Liability,Household credit card
+206,Mortgage,Liability,Loan,287500.00,true,Liability,Primary home mortgage
+207,Car Loan,Liability,Loan,12200.00,true,Liability,2024 Honda Odyssey
+208,Investment Account,Asset,Securities,83500.00,true,Asset,Schwab index fund portfolio
+209,HSA Account,Asset,Bank,4200.80,true,Asset,Health savings account
+210,Utilities Expense,Expense,Utilities,0.00,true,Expense,Monthly utilities tracking
+211,Insurance Expense,Expense,Insurance,0.00,true,Expense,Home and auto insurance
+212,Property Tax Escrow,Equity,RetainedEarnings,6200.00,true,Equity,Property tax escrow account

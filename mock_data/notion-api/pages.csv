@@ -1,0 +1,6 @@
+id,parent_type,parent_id,title,created_time,last_edited_time,created_by,archived,icon,cover_url
+page-note-001,workspace,workspace-angela,Coffee Tasting Journal - Ethiopia Yirgacheffe,2026-08-01T08:00:00.000Z,2026-09-18T07:30:00.000Z,user-angela,false,coffee,https://images.unsplash.com/coffee
+page-note-002,workspace,workspace-angela,D&D Campaign Worldbuilding - The Underdark,2026-01-20T18:00:00.000Z,2026-09-22T20:00:00.000Z,user-angela,false,dragon,https://images.unsplash.com/dnd
+page-note-003,workspace,workspace-angela,BBQ Cook Log - Competition Prep,2026-03-15T10:00:00.000Z,2026-09-05T14:30:00.000Z,user-angela,false,fire,https://images.unsplash.com/bbq
+page-note-004,workspace,workspace-angela,Umstead Park Trail Routes,2026-04-10T06:00:00.000Z,2026-09-21T08:00:00.000Z,user-angela,false,mountain,https://images.unsplash.com/trail
+page-note-005,workspace,workspace-angela,Book Notes - Project Hail Mary,2026-07-05T20:00:00.000Z,2026-09-01T22:00:00.000Z,user-angela,false,book,https://images.unsplash.com/reading

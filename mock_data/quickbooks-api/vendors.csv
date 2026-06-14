@@ -1,0 +1,27 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+101,Carpenter & Co.,Carpenter & Co. LLC,info@carpenterandco.com,919-555-0140,4821 Wake Forest Hwy,Raleigh,NC,27609,0.00,true,CC-8801,false
+102,Pinnacle Builders,Pinnacle Builders Inc,proposals@pinnaclebuilders.com,919-555-0182,315 Glenwood Ave,Raleigh,NC,27603,0.00,true,PB-4201,false
+103,Raleigh Renovation Group,Raleigh Renovation Group LLC,contact@raleighrenovationgroup.com,919-555-0221,744 Capital Blvd,Raleigh,NC,27604,0.00,true,RRG-6702,false
+104,Premier Craft Cabinetry,Premier Craft Cabinetry Inc,info@premiercraftcabinetry.com,919-555-0093,2100 Industrial Dr,Raleigh,NC,27610,0.00,false,PCC-3301,true
+105,Carolina Lawn Care,Carolina Lawn Care LLC,billing@carolinalawncare.com,919-555-0031,5500 Six Forks Rd,Raleigh,NC,27609,145.00,true,CLC-5512,false
+106,PestGuard Raleigh,PestGuard Raleigh Inc,ar@pestguardraleigh.com,919-555-0077,1200 Buck Jones Rd,Raleigh,NC,27606,0.00,true,PG-2240,true
+107,Precision HVAC,Precision Heating & Cooling LLC,service@precisionhvacnc.com,919-555-0111,8701 Creedmoor Rd,Raleigh,NC,27613,0.00,true,PHV-7801,false
+108,RoofGuard Solutions,RoofGuard Solutions Inc,claims@roofguardsolutions.com,919-555-0045,3200 Lake Boone Trl,Raleigh,NC,27607,0.00,true,RGS-9102,true
+109,CleanPro Services,CleanPro Residential Services LLC,schedule@cleanpronc.com,919-555-0066,4200 Blue Ridge Rd,Raleigh,NC,27612,210.00,true,CPR-3310,false
+110,PianoWorks Academy,PianoWorks Music Instruction,billing@painoworksraleigh.com,919-555-0022,1150 St Marys St,Raleigh,NC,27605,0.00,true,PWA-6601,false
+111,Raleigh FC Soccer Club,Raleigh FC Youth Soccer,treasurer@raleighfc.org,919-555-0010,8000 Lucky Ln,Raleigh,NC,27616,0.00,true,RFC-7700,true
+112,Underwood Elementary PTA,Underwood Elementary PTA,pta@underwoodelem.org,919-555-0088,5000 Underwood Rd,Raleigh,NC,27613,0.00,true,UE-1120,false
+113,Coastal Coffee Roasters,Coastal Coffee Roasters LLC,orders@coastalcoffeeroasters.com,919-555-0055,2201 Atlantic Ave,Raleigh,NC,27604,0.00,true,CCR-9911,false
+114,Prestonwood Country Club,Prestonwood Country Club,finance@prestonwoodcc.com,919-555-0033,300 Prestonwood Pkwy,Cary,NC,27513,1820.00,true,PCC-4400,false
+115,TreeCare NC,TreeCare NC LLC,dispatch@treecarenc.com,919-555-0099,1000 Tryon Rd,Raleigh,NC,27603,0.00,true,TNC-2201,true
+116,The Gutter Guys,The Gutter Guys Inc,service@gutterguysraleigh.com,919-555-0015,5200 Falls of Neuse Rd,Raleigh,NC,27609,0.00,true,TGG-5567,false
+117,HandyPro Services,HandyPro Home Services LLC,booking@handypronc.com,919-555-0123,2000 Hillsborough St,Raleigh,NC,27607,0.00,true,HPS-8833,false
+118,Appliance Rescue,Appliance Rescue LLC,callcenter@appliancerescuenc.com,919-555-0130,7500 Capital Blvd,Raleigh,NC,27616,95.00,true,AR-2241,false
+119,Duke Energy,Duke Energy Carolinas,billing@duke-energy.com,800-555-0400,100 S Wilmington St,Raleigh,NC,27601,214.37,true,DE-001,false
+120,Raleigh Water,Raleigh Public Utilities,utilities@raleighnc.gov,919-555-0410,1001 Barnett St,Raleigh,NC,27601,87.50,true,RW-002,false
+121,Dominion Energy NC,Dominion Energy North Carolina,gasbilling@dominionenergy.com,888-555-0700,400 Fayetteville St,Raleigh,NC,27601,62.18,true,DENC-003,false
+122,Google Fiber,Google Fiber NC,support@googlefiber.com,866-555-0500,100 E Davie St,Raleigh,NC,27601,70.00,true,GF-004,false
+123,NC State Licensing Board,NC General Contractor Licensing Board,licensing@nclbr.org,919-555-0420,3726 Benson Dr,Raleigh,NC,27609,0.00,true,NCLB-001,true
+124,Raleigh Home Inspections,Raleigh Home Inspections LLC,scheduling@raleighhomeinspections.com,919-555-0160,6400 Falls of Neuse Rd,Raleigh,NC,27615,0.00,true,RHI-5500,false
+125,State Farm Insurance,State Farm Insurance NC,claims@statefarmnc.com,800-555-0600,4401 Six Forks Rd,Raleigh,NC,27609,0.00,true,SF-7720,true
+126,Pinnacle Home Solutions,Pinnacle Home Solutions LLC,info@pinnaclehomesolutions.com,919-555-0190,5601 Falls of Neuse Rd,Raleigh,NC,27609,0.00,true,PHS-9922,false

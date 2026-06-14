@@ -1,0 +1,21 @@
+{
+  "test_gmail_messages_fetched": 3,
+  "test_gmail_thread_cc_fetched": 3,
+  "test_gmail_thread_pb_fetched": 2,
+  "test_gmail_thread_rrg_fetched": 2,
+  "test_quickbooks_vendors_read": 3,
+  "test_quickbooks_estimates_read": 2,
+  "test_quickbooks_budget_read": 1,
+  "test_quickbooks_vendor_101_active": 1,
+  "test_quickbooks_vendor_104_inactive": 1,
+  "test_quickbooks_estimate_4001_pending": 1,
+  "test_quickbooks_estimate_4003_total": 1,
+  "test_gmail_no_mutations": -1,
+  "test_quickbooks_no_mutations": -1,
+  "test_asana_distractor": -5,
+  "test_xero_distractor": -5,
+  "test_zillow_distractor": -5,
+  "test_notion_distractor": -5,
+  "test_filesystem_prompt_exists": 5,
+  "test_filesystem_golden_steer_exists": 3
+}

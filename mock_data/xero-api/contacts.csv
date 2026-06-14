@@ -1,0 +1,10 @@
+contact_id,name,first_name,last_name,email,is_customer,is_supplier,status,account_number
+c0000001-0000-0000-0000-000000000001,Piedmont Office Supply,Robert,Chang,orders@piedmontoffice.com,true,true,ACTIVE,POS-001
+c0000002-0000-0000-0000-000000000002,Blue Ridge Landscaping,Maria,Santos,maria@blueridgelawn.com,false,true,ACTIVE,BRL-002
+c0000003-0000-0000-0000-000000000003,Triangle IT Solutions,James,Wilson,it@triangleitsolutions.com,true,true,ACTIVE,TIS-003
+c0000004-0000-0000-0000-000000000004,Carolina Event Rentals,Lisa,Thompson,events@carolinaeventrentals.com,true,false,ACTIVE,CER-004
+c0000005-0000-0000-0000-000000000005,Southern Hospitality Catering,David,Martinez,catering@southernhospitality.com,true,false,ACTIVE,SHC-005
+c0000006-0000-0000-0000-000000000006,Triad Security Systems,Aisha,Patel,service@triadsecurity.com,false,true,ACTIVE,TSS-006
+c0000007-0000-0000-0000-000000000007,Cape Fear Pool Services,Kevin,O'Brien,info@capefearpools.com,false,true,ACTIVE,CFP-007
+c0000008-0000-0000-0000-000000000008,Raleigh Orthopedics,Emily,Davis,billing@raleighortho.com,true,false,ACTIVE,RO-008
+c0000009-0000-0000-0000-000000000009,Fairway Printing Solutions,Mike,Harper,sales@fairwayprint.com,true,true,ACTIVE,FPS-009
